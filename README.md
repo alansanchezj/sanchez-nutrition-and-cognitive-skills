@@ -50,7 +50,7 @@ This repository contains the Stata code to replicate the results in the paper. T
 
 3. Place all do-files in `Replication files/Dofiles/`
 
-4. Open each do-file and update the folder path at the top to match your local directory
+4. Open each do-file and update the folder path at the top to match your local directory. **Linux/Mac users:** replace backslashes (`\`) with forward slashes (`/`) in the path globals.
 
 5. Run any do-file independently — **do-files do not need to be run in order**
 
