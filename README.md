@@ -32,4 +32,39 @@ This repository contains the Stata code to replicate the results in the paper. T
 
 ## Replication steps
 
-*To be added.*
+1. Create the following folder structure locally:
+   ```
+   Replication files/
+   ├── Dofiles/
+   ├── Data/
+   └── Output/
+   ```
+
+2. Download the data files from the [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/MEM7HF) and place them in `Replication files/Data/`:
+   - `pe_et_childlevel_230821.dta`
+   - `lasso_prediction_older.dta`
+   - `prediction_index_younger.dta`
+   - `et_ppvt_r2.dta`, `et_ppvt_r3.dta`, `et_cppvt_r3.dta`
+   - `pe_ppvt_r2.dta`, `pe_ppvt_r3.dta`, `pe_cppvt_r3.dta`
+   - `firstborn.dta`, `et_ef_controls.dta`, `pe_ef_controls.dta`
+
+3. Place all do-files in `Replication files/Dofiles/`
+
+4. Open each do-file and update the folder path at the top to match your local directory
+
+5. Run any do-file independently — **do-files do not need to be run in order**
+
+## Do-files
+
+| Do-file | Description |
+|---|---|
+| `0_Tab 1` | Descriptive statistics of YL households in Ethiopia and Peru |
+| `1_Tab 2 3A 6A 7 A2 C1 C2A` | OLS models with adjusted stunting variable |
+| `2_Tab 3B 6B C2B` | Household Fixed Effects (HFE) models with adjusted stunting variable |
+| `3_Tab 4A 5A C4 C5` | OLS models with observed stunting variable |
+| `4_Tab 4B 5B` | HFE models with observed stunting variable |
+| `5_Tab C3` | HFE model using OLS siblings-difference specification |
+| `6_Fig 1 B1 B2 B4` | Distribution of observed and adjusted HAZ |
+| `7_Fig B3` | Predicted vs. observed HAZ for in-sample and out-of-sample children |
+
+> **Note:** Where a table reports results in Panel A (OLS) and Panel B (HFE), the code for each panel is in a separate do-file.
